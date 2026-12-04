@@ -1,0 +1,18 @@
+Paramètres : sous-porteuses 38-63 puis 1-26, Hampel k=5 nsig=3.0 sigma_min=1.0, 100 Hz, fenêtre 401, trou max 100 ms
+
+los_z2_marche_s01: 5450 lignes, 5450 valides, rejets {'json': 0, 'taille': 0, 'timestamp': 0}, 0 discontinuité(s), Hampel 0.024 %, 5599 fenêtres (pas 1), 14 disjointes
+los_z2_marche_s02: 5433 lignes, 5433 valides, rejets {'json': 0, 'taille': 0, 'timestamp': 0}, 0 discontinuité(s), Hampel 0.036 %, 5599 fenêtres (pas 1), 14 disjointes
+los_z2_marche_s03: 5450 lignes, 5450 valides, rejets {'json': 0, 'taille': 0, 'timestamp': 0}, 0 discontinuité(s), Hampel 0.035 %, 5599 fenêtres (pas 1), 14 disjointes
+los_z2_marche_s04: 5450 lignes, 5450 valides, rejets {'json': 0, 'taille': 0, 'timestamp': 0}, 0 discontinuité(s), Hampel 0.07 %, 5599 fenêtres (pas 1), 14 disjointes
+los_z2_vide_s01: 5449 lignes, 5449 valides, rejets {'json': 0, 'taille': 0, 'timestamp': 0}, 0 discontinuité(s), Hampel 0.004 %, 5599 fenêtres (pas 1), 14 disjointes
+los_z2_vide_s02: 5447 lignes, 5447 valides, rejets {'json': 0, 'taille': 0, 'timestamp': 0}, 0 discontinuité(s), Hampel 0.006 %, 5599 fenêtres (pas 1), 14 disjointes
+los_z2_vide_s03: 5445 lignes, 5445 valides, rejets {'json': 0, 'taille': 0, 'timestamp': 0}, 0 discontinuité(s), Hampel 0.006 %, 5598 fenêtres (pas 1), 14 disjointes
+los_z2_vide_s04: 5450 lignes, 5450 valides, rejets {'json': 0, 'taille': 0, 'timestamp': 0}, 0 discontinuité(s), Hampel 0.002 %, 5598 fenêtres (pas 1), 14 disjointes
+
+Total : lignes=43574, valides=43574, rej_json=0, rej_taille=0, rej_timestamp=0, hampel_remplaces=517
+
+Fenêtres par scénario et activité :
+                   fenetres_disjointes  fenetres_pas1
+scenario activite                                    
+los      marche                     56          22396
+         vide                       56          22394
